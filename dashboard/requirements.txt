@@ -1,0 +1,7 @@
+streamlit==1.68.0
+pandas==3.1.2
+plotly==7.2.0
+pymongo==4.20.3
+tzdata==2026.6
+
+pyarrow==26.0.1
